@@ -1,5 +1,10 @@
 # Site Reliability Engineering (SRE) Plan
 
+This Site Reliability Engineering (SRE) plan is designed to provide a comprehensive guide for maintaining and enhancing the reliability, performance, and cost-efficiency of Azure-based cloud infrastructure and applications. It encompasses detailed strategies for infrastructure design, monitoring, incident response, and release engineering, tailored to ensure high availability, scalability, and robustness of services. The plan outlines specific actions, tools, and practices, aligning with industry best practices and Azure's capabilities, to support the continuous delivery and stability of services across different environments.
+
+It includes both strategies that we will implement in the long-term and those that will be released in the first version of our production code.
+
+
 ## Reliability Design for All Infrastructure Resources
 
 ### Azure App Service and Reliability
