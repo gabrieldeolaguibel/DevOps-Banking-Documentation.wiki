@@ -169,7 +169,7 @@ It includes both strategies that we will implement in the long-term and those th
   - Implement environment-specific configurations and parameters.
   - Ensure consistency and reproducibility across all environments.
 
-### Testing Your App and Azure Environment
+### Testing Our App and Azure Environment
 - **Load and Stress Testing**
   - Regularly conduct load and stress tests to simulate real-world traffic.
   - Analyze performance under peak load conditions.
