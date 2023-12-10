@@ -1,7 +1,8 @@
 # Application Design and Deployment Strategy
 
 ## Application design:
-* Include UML diagram
+* UML diagram
+
 * Include sequence diagram for the identified use cases
 * Include database diagram
 * Include design decisions on 12 factor app principles that apply for the MVP ([The Twelve-Factor App (12factor.net)](https://12factor.net/))
