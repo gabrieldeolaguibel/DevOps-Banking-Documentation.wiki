@@ -1,1 +1,18 @@
-Welcome to the DevOps-Banking-Documentation wiki! Please reference the various pages of for specific MVP documentation 
+# Welcome to the DevOps-Banking-Documentation wiki! Please reference the various pages for specific MVP documentation. 
+
+## This project was developed by:
+
+### Gabriel De Olaguibel: Product Owner / Scrum Master
+
+### Keti Sulamanidze: Full-Stack Developer
+### Luca Cuneo: Full-Stack Developer
+
+### Maud Helen Hovland: Infrastructure Developer
+### Jannik Wendt: Infrastructure Developer
+
+### Marc Chebli: Security Developer
+### Felix Gómez-Guillamón: Site Reliability Engineer
+
+### Miranda Drummond: Cloud Architect
+
+
