@@ -34,6 +34,38 @@
 - **Monitoring and Review Process:** Changes to critical code parts will require approval from respective code owners, ensuring oversight and accountability.
 - **Reference:** [About code owners](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-code-owners)
 
+## OpenSSF Guides Adoption
+
+### OpenSSF Overview
+- Focus on securing open source software development.
+- Emphasizes collaboration, best practices, and innovative solutions.
+- [OpenSSF Mission and Vision](https://openssf.org/about/).
+
+### Guides for Adoption
+1. Compiler Options Hardening for C/C++.
+2. CVE Numbering Authority Guide for Open Source.
+3. SCM Best Practices Guide.
+4. Developing More Secure Software Guide.
+5. Evaluating Open Source Software Guide.
+
+## SAFECode Practices Adoption
+
+### Overview
+- Practices for ensuring software functions securely and without flaws.
+- [SAFECode Practices](https://safecode.org/wp-content/uploads/2018/03/SAFECode_Fundamental_Practices_for_Secure_Software_Development_March_2018.pdf).
+
+### Selected Practices for MVP
+1. Secure Coding Standards.
+2. Threat Modeling.
+3. Peer Code Review.
+4. Vulnerability Management.
+5. Security Testing.
+
+## Implementation Plan
+- Steps to integrate the above guides and practices into the MVP.
+- Team roles and responsibilities.
+- Schedule for review and updates.
+
 
 ## Conclusion
 - **Summary of Achievements:** This document summarizes our efforts and achievements in enhancing GitHub workflow and repository security.
