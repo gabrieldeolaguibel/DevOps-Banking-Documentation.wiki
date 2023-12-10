@@ -2,17 +2,13 @@
 
 ## This project was developed by:
 
-### Gabriel De Olaguibel: Product Owner / Scrum Master
-
-### Keti Sulamanidze: Full-Stack Developer
-### Luca Cuneo: Full-Stack Developer
-
-### Maud Helen Hovland: Infrastructure Developer
-### Jannik Wendt: Infrastructure Developer
-
-### Marc Chebli: Security Developer
-### Felix Gómez-Guillamón: Site Reliability Engineer
-
-### Miranda Drummond: Cloud Architect
+* Gabriel De Olaguibel: Product Owner / Scrum Master
+* Keti Sulamanidze: Full-Stack Developer
+* Luca Cuneo: Full-Stack Developer
+* Maud Helen Hovland: Infrastructure Developer
+* Jannik Wendt: Infrastructure Developer
+* Marc Chebli: Security Developer
+* Felix Gómez-Guillamón: Site Reliability Engineer
+* Miranda Drummond: Cloud Architect
 
 
