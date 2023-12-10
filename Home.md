@@ -1,6 +1,6 @@
 # Welcome to the DevOps-Banking-Documentation wiki! Please reference the various pages for specific MVP documentation. 
 
-## This project was developed by:
+## The Agile Team behind the project:
 
 * Gabriel De Olaguibel: Product Owner / Scrum Master
 * Keti Sulamanidze: Full-Stack Developer
