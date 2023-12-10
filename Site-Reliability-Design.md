@@ -147,6 +147,18 @@ It includes both strategies that we will implement in the long-term and those th
   - Configure alerts for SLO breaches or potential risks.
   - Implement automated incident response workflows.
 
+We have set-up 11 different SLIs and SLOs, one per deployed resource: 
+
+alert-lemonke-asp-prod -> Alert when CPU utilization is over 80%
+alert-lemonke-asp-uat -> Alert when CPU utilization is over 80%
+alert-lemonke-be-prod -> Alert when average response time is over 200ms
+alert-lemonke-be-uat -> Alert when average response time is over 200ms
+alert-lemonke-dbsrv-prod -> Alert when CPU utilization is over 70%
+alert-lemonke-dbsrv-uat -> Alert when CPU utilization is over 70%
+alert-lemonke-dbsrv-dev -> Alert when CPU utilization is over 70%
+alert-lemonke-kv -> Alert when latency is over 100ms
+
+
 ## Release Engineering
 
 ### Release Engineering App Development
