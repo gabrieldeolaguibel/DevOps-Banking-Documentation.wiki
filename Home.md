@@ -1,5 +1,7 @@
 # Welcome to the DevOps-Banking-Documentation wiki! Please reference the various pages for specific MVP documentation. 
 
+This wiki covers all of the key aspects of our project.
+
 ## The Agile Team behind the project:
 
 * Gabriel De Olaguibel: Product Owner / Scrum Master
