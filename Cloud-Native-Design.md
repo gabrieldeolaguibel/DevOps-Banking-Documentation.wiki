@@ -37,7 +37,7 @@
 * Reliability: Implementation of Azure's load balancing, auto-scaling, and high-availability features, along with strategies for ensuring application uptime and robust error handling.
 * Security: Detailed focus on user authentication security, data encryption methodologies, adherence to Azure security standards, and comprehensive strategies for managing credentials and sensitive data using Azure Key Vault.
 * Cost Optimization: Strategies for utilizing Azure's scalable cloud resources, including cost-benefit analysis, resource allocation optimization, and monitoring tools to manage cloud expenditure.
-* Operational Excellence: In-depth implementation of Azure DevOps tools, covering automated pipelines, monitoring setups, and maintenance routines. Detailed description of deployment strategies such as blue-green deployments and canary releases.
+* Operational Excellence: In-depth implementation of Azure DevOps tools, covering automated pipelines, monitoring setups, and maintenance routines. Detailed description of deployment strategies mainly focusing on Test Driven Development.
 * Performance Efficiency: Ensuring efficient performance, including resource utilization optimization, performance monitoring tools such as app service, and adherence to Azure performance efficiency principles.
 ## Implementation Plan
 * Development Phases: More detail in our [sprint plan](https://dev.azure.com/gdeolaguibelieu2021/DevOpsGroupWork/_sprints/taskboard/DevOpsGroupWork%20Team/DevOpsGroupWork/Sprint%203) on our phases. Contains initial setup, through local development and testing environments, to staging and production deployments.
