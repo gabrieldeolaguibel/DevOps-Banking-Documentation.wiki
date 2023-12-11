@@ -27,13 +27,13 @@ For Edit Account:
 | 3                |Config|Security and flexibility are at the heart of our configuration management. Sensitive configuration data, like database URLs and API keys, are securely stowed away in environment variables. These are managed with finesse within `config.py` and `.env` files, away from the prying eyes of the main codebase.|
 | 4                |Backing Services|Versatility in our backing services, including the PostgreSQL database and Azure Web Apps, is a key tenet. These services, treated as attached resources, offer the agility to be connected or disconnected seamlessly, without altering the core essence of our application’s codebase.|
 | 5                |Build, release, run|Our CI/CD pipeline, powered by GitHub Actions, is a well-oiled machine that distinctly separates the build, release, and run stages. This meticulous segregation ensures that each phase - from code compilation to combining the build with the current configuration, and finally the app's execution - is executed with precision, enhancing reliability and consistency.|
-| 6                |Processes|                |
-| 7                |Process Binding|                |
-| 8                |Concurrency|                |
-| 9                |Disposability|                |
-| 10               |Dev/Prod Parity|                |
-| 11               |Logs|                |
-| 12               |Admin Processes|                |
+| 6                |Processes|Embracing statelessness, the app doesn't rely on local storage or server-specific configurations. This strategy propels its scalability and resilience, qualities that are essential in the ever-evolving cloud-based landscape.|
+| 7                |Process Binding|Our application stands independent, not needing runtime injection of a web server. This adherence to the port binding principle bolsters its autonomy and ensures seamless compatibility with modern cloud-native deployment models.|
+| 8                |Concurrency|The app's scalability is meticulously managed at the process level. Leveraging Azure’s robust cloud infrastructure, it adeptly scales in response to process demands, ensuring smooth handling of diverse loads and user traffic.|
+| 9                |Disposability|Both the Flask backend and Vue.js frontend are engineered for rapid start-up and graceful shutdown. This design philosophy of disposability plays a crucial role in dynamic cloud environments, allowing for quick scaling or restarts without a hitch.|
+| 10               |Dev/Prod Parity|We maintain a similarity across all environments – development, staging, and production. This strategic parity minimizes discrepancies that could lead to bugs, thereby streamlining maintenance and debugging processes.|
+| 11               |Logs|In our world, logs are treated as transient event streams, not confined to local files. Instead, they are streamed to stdout, captured, and managed by Azure's proficient services, ensuring a streamlined log management process.|
+| 12               |Admin Processes|Administrative and management tasks are executed as discrete, one-off processes within the app’s environment, courtesy of our cloud infrastructure. This approach ensures these tasks seamlessly coexist with the app’s regular operations, enhancing operational efficiency and stability.|
 
 
 ## Deployment strategy
