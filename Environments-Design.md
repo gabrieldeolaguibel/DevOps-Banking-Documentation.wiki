@@ -32,6 +32,6 @@ Production Environment:
 * Detailed timeline and responsibilities are outlined for the team in the DevOps board, covering the implementation of the environment setup and deployment strategy.
 * Ensures a coordinated effort and timely execution of project milestones.
 ## References
-Azure Architecture Center: [Link to Azure Architecture Center](https://chat.openai.com/#)
-DevOps Checklist: [Link to Azure DevOps Checklist](https://chat.openai.com/#)
-DevSecOps Guidelines: [Link to DevSecOps Guidelines](https://chat.openai.com/#)
+Azure Architecture Center: [Link to Azure Architecture Center]()
+DevOps Checklist: [Link to Azure DevOps Checklist]()
+DevSecOps Guidelines: [Link to DevSecOps Guidelines]()
