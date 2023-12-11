@@ -1,43 +1,37 @@
 # Environments Design for MVP
 ## Introduction
-Overview of the deployment strategy and environment design for the MVP.
-Importance of aligning with Azure DevOps and DevSecOps best practices.
+The environment design for the IE Bank App MVP focuses on creating a robust, scalable, and secure infrastructure. Leveraging Azure DevOps and DevSecOps best practices, our approach ensures optimal performance, security, and reliability.
 ## Deployment Strategy
-High-Level Strategy:
-Description of the overall deployment approach (e.g., blue-green deployments, canary releases).
-How this strategy supports the MVP's goals and scalability.
-Continuous Integration/Continuous Deployment (CI/CD):
-Outline of CI/CD pipelines using GitHub Actions.
-Steps for automated testing, building, and deployment processes.
+* High-Level Strategy: Blue-green deployments and canary releases are employed to minimize downtime and facilitate smooth rollouts.
+* Continuous Integration/Continuous Deployment (CI/CD): Utilizes GitHub Actions to automate the testing, building, and deployment processes. This pipeline supports rapid iterations and consistent quality.
 ## Environment Design
 Development Environment:
-Setup for local development, including necessary tools and configurations.
-Use of Docker for consistent development environments.
+* Local development setup includes tools like Python, Flask, SQLAlchemy, and Vue.js.
+* Docker is used for creating consistent development environments, mirroring production settings.
+
 Testing Environment:
-Configuration of testing environments, including integration and user acceptance testing (UAT).
-Tools and services used for automated testing.
+* Designed for rigorous automated and manual testing, including integration and user acceptance testing (UAT).
+* Utilizes tools like Azure Monitor and Application Insights for detailed performance and operational insights.
+
 Staging Environment:
-Details of the staging/pre-production environment.
-Process for final testing and client review before production deployment.
+* Serves as the pre-production environment, mirroring the production setup for final testing and client reviews.
+* Enables real-world testing scenarios and performance evaluation.
+
 Production Environment:
-Security measures and performance optimizations for the production setup.
-Monitoring and logging tools in place.
+* Optimized for security and performance, incorporating encryption, Azure Key Vault for secrets management, and strict access controls.
+* Employs Azure Web Apps for hosting, with features like auto-scaling and load balancing to ensure high availability.
+
 ## DevOps Checklist Review
-Review key points from the Azure DevOps checklist.
-Decisions made for each point and their rationale.
-How these decisions impact the deployment strategy and environment design.
+* Key points from the Azure DevOps checklist are reviewed and integrated into the deployment strategy.
+* Decisions made are based on ensuring scalability, security, and operational efficiency.
 ## DevSecOps with GitHub Security
-Security Integration in CI/CD:
-Incorporation of security checks and vulnerability scanning in CI/CD pipelines.
-Compliance and Security Standards:
-Adherence to industry security standards and compliance requirements.
-Secrets Management:
-Strategy for secure handling of secrets and credentials.
+* Security Integration in CI/CD: Incorporates security checks and vulnerability scanning within the CI/CD pipeline.
+* Compliance and Security Standards: Adheres to industry security standards and compliance requirements.
+* Secrets Management: Utilizes Azure Key Vault for secure handling of secrets and credentials.
 ## Implementation Plan
-Detailed plan outlining the implementation of the environment setup and deployment strategy.
-Timeline and responsibilities within the team.
+* Detailed timeline and responsibilities are outlined for the team in the DevOps board, covering the implementation of the environment setup and deployment strategy.
+* Ensures a coordinated effort and timely execution of project milestones.
 ## References
-Links to Azure Architecture Center, DevOps checklist, and DevSecOps guidelines.
-Conclusion
-Summary of the environments design and its alignment with Azure and GitHub best practices.
-Future steps for environment optimization and scaling.
+Azure Architecture Center: [Link to Azure Architecture Center](https://chat.openai.com/#)
+DevOps Checklist: [Link to Azure DevOps Checklist](https://chat.openai.com/#)
+DevSecOps Guidelines: [Link to DevSecOps Guidelines](https://chat.openai.com/#)
