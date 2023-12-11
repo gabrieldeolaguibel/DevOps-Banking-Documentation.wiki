@@ -10,10 +10,10 @@
 * Technology Stack: Use of Flask for backend API management, SQLAlchemy for database interactions, Vue.js for dynamic frontend development, Docker for containerization, and Azure for hosting and cloud services.
 ## Backend Design
 * Dockerization of Flask Backend:
-> * Dockerfile Configuration: Dockerfile is created, including Python environment setup, dependencies installation, and defining the application's entry point for seamless Docker integration.
-> * Container Benefits: Highlights benefits like environment consistency, enhanced portability, and isolation that Docker offers, ensuring minimal discrepancies between development, staging, and production environments.
+* Dockerfile Configuration: Dockerfile is created, including Python environment setup, dependencies installation, and defining the application's entry point for seamless Docker integration.
+* Container Benefits: Highlights benefits like environment consistency, enhanced portability, and isolation that Docker offers, ensuring minimal discrepancies between development, staging, and production environments.
 * Deployment on Azure App Service for Containers:
-> * Deployment Steps: Deployed using bicep infrastructure to deploy the resources first, followed by backend and frontend to ensure seamless integration.
+* Deployment Steps: Deployed using bicep infrastructure to deploy the resources first, followed by backend and frontend to ensure seamless integration.
 * [Tutorial: Publish Azure Static Web Apps using an ARM template | Microsoft Learn](https://learn.microsoft.com/en-us/azure/static-web-apps/publish-azure-resource-manager?tabs=azure-cli)
 * [Build configuration for Azure Static Web Apps | Microsoft Learn](https://learn.microsoft.com/en-us/azure/static-web-apps/build-configuration?tabs=github-actions#build-and-deploy)
 * [Tutorial: Use GitHub Actions to deploy to an App Service custom container and connect to a database - Azure App Service | Microsoft Learn](https://learn.microsoft.com/en-us/azure/app-service/app-service-sql-github-actions)
