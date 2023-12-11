@@ -7,18 +7,26 @@
 * Communication: RESTful APIs facilitate seamless interaction between the Flask backend and Vue.js frontend.
 * Containerization: Docker containers encapsulate the backend, ensuring consistent environments across development and production.
 * Hosting and Services: Utilizes Azure App Service for deploying the Dockerized backend and Azure Static Web Apps for hosting the frontend.
-* Technology Stack: In-depth use of Flask for backend API management, SQLAlchemy for database interactions, Vue.js for dynamic frontend development, Docker for containerization, and Azure for hosting and cloud services.
+* Technology Stack: Use of Flask for backend API management, SQLAlchemy for database interactions, Vue.js for dynamic frontend development, Docker for containerization, and Azure for hosting and cloud services.
 ## Backend Design
 * Dockerization of Flask Backend:
-> * Dockerfile Configuration: Detailed creation of Dockerfile for the Flask application, including Python environment setup, dependencies installation, and defining the application's entry point for seamless Docker integration.
+> * Dockerfile Configuration: Dockerfile is created, including Python environment setup, dependencies installation, and defining the application's entry point for seamless Docker integration.
 > * Container Benefits: Highlights benefits like environment consistency, enhanced portability, and isolation that Docker offers, ensuring minimal discrepancies between development, staging, and production environments.
 * Deployment on Azure App Service for Containers:
-> * Deployment Steps: Elaborate guide on container deployment using Azure App Service, including configuration nuances for optimal performance.
-> * Azure Documentation: # Fill this in
+> * Deployment Steps: Deployed using bicep infrastructure to deploy the resources first, followed by backend and frontend to ensure seamless integration.
+* [Tutorial: Publish Azure Static Web Apps using an ARM template | Microsoft Learn](https://learn.microsoft.com/en-us/azure/static-web-apps/publish-azure-resource-manager?tabs=azure-cli)
+* [Build configuration for Azure Static Web Apps | Microsoft Learn](https://learn.microsoft.com/en-us/azure/static-web-apps/build-configuration?tabs=github-actions#build-and-deploy)
+* [Tutorial: Use GitHub Actions to deploy to an App Service custom container and connect to a database - Azure App Service | Microsoft Learn](https://learn.microsoft.com/en-us/azure/app-service/app-service-sql-github-actions)
 ## Frontend Design
 * Static Web App for Vue.js Frontend:
-* Preparation Steps: Detailed preparation of Vue.js app for static deployment, including build configuration, optimization techniques, and environment variable management.
-* Azure Deployment: Comprehensive step-by-step process for deploying on Azure Static Web Apps, including setting up GitHub Actions for continuous integration and deployment.
+* Preparation Steps: Vue.js app is developed for static deployment, including build configuration, optimization techniques, and environment variable management. A number of pages are added and configured to seamlessly integrate, for more information on the interactions see the Application design wiki.
+* Azure Deployment:Documentation, including setting up GitHub Actions for continuous integration and deployment.
+* [Azure/static-web-apps-deploy: Enable GitHub developers to deploy to Azure Static Web Apps using GitHub Actions](https://github.com/Azure/static-web-apps-deploy)
+* [Quickstart: Run a custom container on App Service - Azure App Service | Microsoft Learn](https://learn.microsoft.com/en-us/azure/app-service/quickstart-custom-container?tabs=dotnet&pivots=container-linux-vscode)
+* [Custom container CI/CD from GitHub Actions - Azure App Service | Microsoft Learn](https://learn.microsoft.com/en-us/azure/app-service/deploy-container-github-action?tabs=service-principal)
+* [Tutorial: Build and run a custom image in Azure App Service - Azure App Service | Microsoft Learn](https://learn.microsoft.com/en-us/azure/app-service/tutorial-custom-container?tabs=azure-cli&pivots=container-linux)
+* [Basic web application - Azure Reference Architectures | Microsoft Learn](https://learn.microsoft.com/en-us/azure/architecture/web-apps/app-service/architectures/basic-web-app?tabs=cli)
+* [Tutorial: Deploy a Vue app on Azure Static Web Apps | Microsoft Learn](https://learn.microsoft.com/en-us/azure/static-web-apps/deploy-vue?pivots=github)
 * CI/CD Integration: Elaborates on integrating GitHub Actions for automated build and deployment processes, with references to Azure documentation for advanced configurations and troubleshooting.
 ## Cloud Services Integration
 * System Interaction: Detailed description of how the frontend communicates with the Dockerized Flask backend within Azure, focusing on API interactions, data flow, and service integration.
