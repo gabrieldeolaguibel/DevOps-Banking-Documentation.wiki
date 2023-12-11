@@ -1,22 +1,22 @@
 # Application Design and Deployment Strategy
 
 ## Application design:
-* UML diagram
+* ## UML diagramas
+* Class Model
+<img width="446" alt="image" src="https://github.com/gabrieldeolaguibel/DevOps-Banking-Documentation/assets/117724212/bbf15c1a-bd13-4e1f-850e-706a2c6feadd">
+
+Include sequence diagram for the identified use cases
+
+* For Create Account:
+<img width="490" alt="image" src="https://github.com/gabrieldeolaguibel/DevOps-Banking-Documentation/assets/117724212/28992aff-a73e-4220-bb82-5d4e5eb8970f">
+
+* For Delete Account:
+
+* For Edit Account: 
 
 
-* Include sequence diagram for the identified use cases
-
-For Create Account:
-
-For Read Account
-
-For Delete Account:
-
-For Edit Account: 
-
-
-* Include database diagram
-
+* Database diagram
+<img width="259" alt="image" src="https://github.com/gabrieldeolaguibel/DevOps-Banking-Documentation/assets/117724212/7b6f1753-e9f1-4e39-b7ea-ff212a66d924">
 
 * Include design decisions on 12 factor app principles that apply for the MVP ([The Twelve-Factor App (12factor.net)](https://12factor.net/))
 
