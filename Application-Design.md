@@ -22,10 +22,10 @@ For Edit Account:
 
 | Principle Number | App Principles | Implementation |
 |------------------|----------------|----------------|
-| 1                |                |                |
-| 2                |                |                |
-| 3                |                |                |
-| 4                |                |                |
+| 1                |Codespaces      |                |
+| 2                |Dependencies    |                |
+| 3                |Config          |                |
+| 4                |Backing Services              |                |
 | 5                |                |                |
 | 6                |                |                |
 | 7                |                |                |
