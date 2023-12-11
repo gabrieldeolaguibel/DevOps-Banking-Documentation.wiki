@@ -3,6 +3,8 @@
 * The MVP for the IE Bank app is to develop a web application to revolutionize digital banking, focusing on secure and convenient access to banking services.
 * The project adheres to cloud-native design principles, focusing on scalability, resilience, efficient resource utilization, and flexibility, crucial for modern banking applications.
 ## Architecture Overview
+![image](https://github.com/gabrieldeolaguibel/DevOps-Banking-Documentation/assets/117724212/096b7ea1-d385-4287-9c6e-981b8eade1b0)
+
 * Structure: A full-stack web application combining a Python Flask backend with a Vue.js frontend.
 * Communication: RESTful APIs facilitate seamless interaction between the Flask backend and Vue.js frontend.
 * Containerization: Docker containers encapsulate the backend, ensuring consistent environments across development and production.
