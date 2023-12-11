@@ -1,39 +1,38 @@
 # Cloud Native Design for MVP
 ## Introduction
-* Brief overview of the MVP, its purpose, and its core functionalities.
-* Explanation of cloud-native design principles being applied.
+* The MVP for the IE Bank app is to develop a web application to revolutionize digital banking, focusing on secure and convenient access to banking services.
+* The project adheres to cloud-native design principles, focusing on scalability, resilience, efficient resource utilization, and flexibility, crucial for modern banking applications.
 ## Architecture Overview
-High-level architecture diagram showing the frontend, backend, and their interaction.
-Description of the technology stack (Flask, Vue.js, Docker, Azure).
+* Structure: A full-stack web application combining a Python Flask backend with a Vue.js frontend.
+* Communication: RESTful APIs facilitate seamless interaction between the Flask backend and Vue.js frontend.
+* Containerization: Docker containers encapsulate the backend, ensuring consistent environments across development and production.
+* Hosting and Services: Utilizes Azure App Service for deploying the Dockerized backend and Azure Static Web Apps for hosting the frontend.
+* Technology Stack: In-depth use of Flask for backend API management, SQLAlchemy for database interactions, Vue.js for dynamic frontend development, Docker for containerization, and Azure for hosting and cloud services.
 ## Backend Design
-Dockerization of Flask Backend:
-Steps to containerize the Flask app using Docker.
-Link to the Dockerfile and relevant configuration files.
-Deployment on Azure App Service for Containers:
-Guide on deploying the Docker container on Azure App Service.
-Reference to Azure tutorials and documentation for custom containers.
+* Dockerization of Flask Backend:
+> * Dockerfile Configuration: Detailed creation of Dockerfile for the Flask application, including Python environment setup, dependencies installation, and defining the application's entry point for seamless Docker integration.
+> * Container Benefits: Highlights benefits like environment consistency, enhanced portability, and isolation that Docker offers, ensuring minimal discrepancies between development, staging, and production environments.
+* Deployment on Azure App Service for Containers:
+> * Deployment Steps: Elaborate guide on container deployment using Azure App Service, including configuration nuances for optimal performance.
+> * Azure Documentation: # Fill this in
 ## Frontend Design
-Static Web App for Vue.js Frontend:
-Process of preparing the Vue.js app for deployment as a static web app.
-Steps to deploy the Vue.js app on Azure Static Web Apps.
-Use of GitHub Actions for CI/CD as detailed in Azure documentation.
+* Static Web App for Vue.js Frontend:
+* Preparation Steps: Detailed preparation of Vue.js app for static deployment, including build configuration, optimization techniques, and environment variable management.
+* Azure Deployment: Comprehensive step-by-step process for deploying on Azure Static Web Apps, including setting up GitHub Actions for continuous integration and deployment.
+* CI/CD Integration: Elaborates on integrating GitHub Actions for automated build and deployment processes, with references to Azure documentation for advanced configurations and troubleshooting.
 ## Cloud Services Integration
-Explanation of how the frontend and backend interact within the Azure environment.
-Details on any Azure-specific configurations or services used (e.g., Azure Database Services).
+System Interaction: Detailed description of how the frontend communicates with the Dockerized Flask backend within Azure, focusing on API interactions, data flow, and service integration.
+Azure-specific Configurations: In-depth details on integrating with Azure Database Services, Azure App Service configurations, and leveraging Azure-specific tools and services for enhanced performance and security.
 ## Implementation of Well-Architected Framework Principles
-Reliability:
-Chosen principles and their implementation in the MVP.
-Security:
-Security measures and principles applied.
-Cost Optimization:
-Strategies adopted for cost-effective cloud resource utilization.
-Operational Excellence:
-Practices implemented for smooth operations and maintenance.
-Performance Efficiency:
-Techniques used to ensure efficient performance.
+Reliability: Implementation of Azure's load balancing, auto-scaling, and high-availability features, along with detailed strategies for ensuring application uptime and robust error handling.
+Security: Detailed focus on user authentication security, data encryption methodologies, adherence to Azure security standards, and comprehensive strategies for managing credentials and sensitive data using Azure Key Vault.
+Cost Optimization: Strategies for utilizing Azure's scalable cloud resources, including cost-benefit analysis, resource allocation optimization, and monitoring tools to manage cloud expenditure.
+Operational Excellence: In-depth implementation of Azure DevOps tools, covering automated pipelines, monitoring setups, and maintenance routines. Detailed description of deployment strategies such as blue-green deployments and canary releases.
+Performance Efficiency: Detailed approach to ensuring efficient performance, including resource utilization optimization, performance monitoring tools, and adherence to Azure performance efficiency principles.
 ## Implementation Plan
-Step-by-step plan for the implementation of the MVP.
-Collaboration with the Product Owner and the team.
+Development Phases: Comprehensive plan covering all development stages, from initial setup, through local development and testing environments, to staging and production deployments.
+Collaboration Strategy: Detailed strategies for engaging with the Product Owner and development team, emphasizing Agile methodologies, iterative development, and regular feedback integration.
+Milestones: Specific milestones set for feature development, testing phases, user feedback integration, and final deployment readiness.
 ## Timeline and milestones.
 References
 Links to Microsoft Azure Reference Architectures and other resources used.
