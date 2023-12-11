@@ -7,12 +7,19 @@
 
 Include sequence diagram for the identified use cases
 
+* General Structure
+<img width="271" alt="image" src="https://github.com/gabrieldeolaguibel/DevOps-Banking-Documentation/assets/117724212/b3721695-ef1d-4728-8d94-ac9268a53c99">
+
 * For Create Account:
 <img width="490" alt="image" src="https://github.com/gabrieldeolaguibel/DevOps-Banking-Documentation/assets/117724212/28992aff-a73e-4220-bb82-5d4e5eb8970f">
 
 * For Delete Account:
+<img width="288" alt="image" src="https://github.com/gabrieldeolaguibel/DevOps-Banking-Documentation/assets/117724212/604f5923-bb46-4cd6-b40a-cac54b8a2c37">
+
 
 * For Edit Account: 
+<img width="286" alt="image" src="https://github.com/gabrieldeolaguibel/DevOps-Banking-Documentation/assets/117724212/8ceaabaa-9d8b-4454-9c91-5405ce0871c1">
+
 
 
 * Database diagram
