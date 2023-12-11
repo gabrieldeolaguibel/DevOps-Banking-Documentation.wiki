@@ -27,23 +27,24 @@
 * [Tutorial: Build and run a custom image in Azure App Service - Azure App Service | Microsoft Learn](https://learn.microsoft.com/en-us/azure/app-service/tutorial-custom-container?tabs=azure-cli&pivots=container-linux)
 * [Basic web application - Azure Reference Architectures | Microsoft Learn](https://learn.microsoft.com/en-us/azure/architecture/web-apps/app-service/architectures/basic-web-app?tabs=cli)
 * [Tutorial: Deploy a Vue app on Azure Static Web Apps | Microsoft Learn](https://learn.microsoft.com/en-us/azure/static-web-apps/deploy-vue?pivots=github)
-* CI/CD Integration: Elaborates on integrating GitHub Actions for automated build and deployment processes, with references to Azure documentation for advanced configurations and troubleshooting.
+* CI/CD Integration: Leverages the integration GitHub Actions for automated build and deployment processes. 
 ## Cloud Services Integration
-* System Interaction: Detailed description of how the frontend communicates with the Dockerized Flask backend within Azure, focusing on API interactions, data flow, and service integration.
-* Azure-specific Configurations: In-depth details on integrating with Azure Database Services, Azure App Service configurations, and leveraging Azure-specific tools and services for enhanced performance and security.
+* System Interaction: Frontend communicates with the Dockerized Flask backend within Azure, focusing on API interactions, data flow, and service integration.
+* Azure-specific Configurations: Integrates with Azure Database Services, Azure App Service configurations, and leverages Azure-specific tools and services for enhanced performance and security.
 ## Implementation of Well-Architected Framework Principles
-* Reliability: Implementation of Azure's load balancing, auto-scaling, and high-availability features, along with detailed strategies for ensuring application uptime and robust error handling.
+* Reliability: Implementation of Azure's load balancing, auto-scaling, and high-availability features, along with strategies for ensuring application uptime and robust error handling.
 * Security: Detailed focus on user authentication security, data encryption methodologies, adherence to Azure security standards, and comprehensive strategies for managing credentials and sensitive data using Azure Key Vault.
 * Cost Optimization: Strategies for utilizing Azure's scalable cloud resources, including cost-benefit analysis, resource allocation optimization, and monitoring tools to manage cloud expenditure.
 * Operational Excellence: In-depth implementation of Azure DevOps tools, covering automated pipelines, monitoring setups, and maintenance routines. Detailed description of deployment strategies such as blue-green deployments and canary releases.
-* Performance Efficiency: Detailed approach to ensuring efficient performance, including resource utilization optimization, performance monitoring tools, and adherence to Azure performance efficiency principles.
+* Performance Efficiency: Ensuring efficient performance, including resource utilization optimization, performance monitoring tools such as app service, and adherence to Azure performance efficiency principles.
 ## Implementation Plan
-* Development Phases: Comprehensive plan covering all development stages, from initial setup, through local development and testing environments, to staging and production deployments.
-* Collaboration Strategy: Detailed strategies for engaging with the Product Owner and development team, emphasizing Agile methodologies, iterative development, and regular feedback integration.
-* Milestones: Specific milestones set for feature development, testing phases, user feedback integration, and final deployment readiness.
-## Timeline and milestones.
-* References
-* Links to Microsoft Azure Reference Architectures and other resources used.
-* Conclusion
-* Summary of the cloud-native design approach.
-* Expected outcomes and future steps.
+* Development Phases: More detail in our [sprint plan](https://dev.azure.com/gdeolaguibelieu2021/DevOpsGroupWork/_sprints/taskboard/DevOpsGroupWork%20Team/DevOpsGroupWork/Sprint%203) on our phases. Contains initial setup, through local development and testing environments, to staging and production deployments.
+* Collaboration Strategy: Developed strategies for engaging with the Product Owner and development team, emphasizing Agile methodologies, iterative development, and regular feedback integration.
+* Milestones: Shown in our [epics](https://dev.azure.com/gdeolaguibelieu2021/DevOpsGroupWork/_sprints/taskboard/DevOpsGroupWork%20Team/DevOpsGroupWork/Sprint%203)
+
+## Conclusion
+* The Cloud Native Design for the IE Bank MVP is a detailed plan to develop a web application for revolutionizing digital banking. The design follows cloud-native principles, ensuring scalability, resilience, and efficient resource utilization. The architecture features a Python Flask backend and a Vue.js frontend connected via RESTful APIs, with backend containerization using Docker for consistent environments across development stages. Deployment leverages Azure App Service and Azure Static Web Apps. The backend design includes detailed Dockerfile configuration and deployment steps using Azure resources, with links to relevant Azure tutorials and documentation.
+
+* The frontend design focuses on preparing the Vue.js app for static deployment and integrating GitHub Actions for CI/CD. Cloud services integration details how the frontend and Dockerized Flask backend communicate within Azure, utilizing Azure-specific tools and services for performance and security.
+
+* Key principles from the Microsoft Well-Architected Framework are implemented, covering reliability, security, cost optimization, operational excellence, and performance efficiency. The implementation plan includes detailed development phases, a collaboration strategy emphasizing Agile methodologies, and milestones outlined in the project's sprint plan and epics. The design is meticulous, aiming to make IE Bank the ultimate digital banking solution, combining convenience and security.
