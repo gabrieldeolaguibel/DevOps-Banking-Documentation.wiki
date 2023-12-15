@@ -19,6 +19,9 @@
 - **Integration Steps:** Integration involves setting up CodeQL in the GitHub Actions pipeline, configuring it to scan pull requests and commits.
 - **Configuration and Setup:** Custom rules tailored to Vue.js specifics will be implemented.
 - **Reference:** [Configuring default setup for code scanning](https://docs.github.com/en/code-security/secure-coding/configuring-code-scanning)
+<img width="1118" alt="Screenshot 2023-12-15 at 16 17 38" src="https://github.com/gabrieldeolaguibel/DevOps-Banking-Documentation/assets/85930577/0ce5b301-ab09-482c-af71-92eef6534fb8">
+
+
 ### Backend (Python) Integration
 - **Integration Steps:** CodeQL will be integrated similarly for the Python backend, with a focus on identifying Python-specific vulnerabilities.
 - **Configuration and Setup:** The setup will include Python package scanning and dependency checks.
@@ -27,6 +30,7 @@
 ## OSSF Scorecard Implementation
 - **Integration Process:** The OSSF Scorecard will be implemented within the CI/CD pipeline to assess the security posture of our repositories continuously.
 - **Use Cases and Benefits:** The Scorecard will help in identifying common security issues and ensuring compliance with best practices.
+<img width="1118" alt="Screenshot 2023-12-15 at 16 18 58" src="https://github.com/gabrieldeolaguibel/DevOps-Banking-Documentation/assets/85930577/3c895999-41fa-465a-b156-1d1a914a25af">
 - **Reference:** [OSSF Scorecard action](https://github.com/marketplace/actions/ossf-scorecard-action)
 
 ## Monitoring Changes with CODEOWNERS
@@ -34,7 +38,7 @@
 - **Monitoring and Review Process:** Changes to critical code parts will require approval from respective code owners, ensuring oversight and accountability.
 - **Reference:** [About code owners](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-code-owners)
 
-###. Application of Five Key SAFECode Practices
+### Application of Five Key SAFECode Practices
 
 **Defining and Managing Application Security Controls**: We emphasize the identification and management of Application Security Controls (ASCs), which are critical for a robust secure software development program. This involves active supervision of these controls.
 
