@@ -34,39 +34,46 @@
 - **Monitoring and Review Process:** Changes to critical code parts will require approval from respective code owners, ensuring oversight and accountability.
 - **Reference:** [About code owners](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-code-owners)
 
-## OpenSSF Guides Adoption
+###. Application of Five Key SAFECode Practices
 
-### OpenSSF Overview
-- Focus on securing open source software development.
-- Emphasizes collaboration, best practices, and innovative solutions.
-- [OpenSSF Mission and Vision](https://openssf.org/about/).
+**Defining and Managing Application Security Controls**: We emphasize the identification and management of Application Security Controls (ASCs), which are critical for a robust secure software development program. This involves active supervision of these controls.
 
-### Guides for Adoption
-1. Compiler Options Hardening for C/C++.
-2. CVE Numbering Authority Guide for Open Source.
-3. SCM Best Practices Guide.
-4. Developing More Secure Software Guide.
-5. Evaluating Open Source Software Guide.
+**Emphasizing Secure Design and Threat Modeling**: Our approach integrates threat modeling with secure design principles. This helps in recognizing necessary security features for data protection and fulfilling user needs. We focus on:
+- Implementing Secure Design Principles
+- Engaging in PASTA Threat Modeling
+- Crafting an Encryption Strategy
+- Standardizing Identity and Access Management
+- Setting Log Requirements and Audit Practices
 
-## SAFECode Practices Adoption
+**Adopting Secure Coding Practices**: Our objective in software development is to significantly reduce unintentional security vulnerabilities at the code level. This involves:
+- Establishing Coding Standards and Conventions
+- Employing Safe Functions
+- Utilizing Code Analysis Tools for Security Detection
+- Ensuring Early and Safe Data Handling
+- Effective Error Handling
+- Managing Security Risks in Third-party Components
 
-### Overview
-- Practices for ensuring software functions securely and without flaws.
-- [SAFECode Practices](https://safecode.org/wp-content/uploads/2018/03/SAFECode_Fundamental_Practices_for_Secure_Software_Development_March_2018.pdf).
+**Testing and Validation for Security**: We use security testing as a critical tool to find and address product weaknesses, guiding our security efforts and decisions on third-party components integration.
 
-### Selected Practices for MVP
-1. Secure Coding Standards.
-2. Threat Modeling.
-3. Peer Code Review.
-4. Vulnerability Management.
-5. Security Testing.
+**Handling Security Findings**: Beyond identifying weaknesses through secure development practices, we prioritize rectifying these issues to enhance our product's security posture. This involves defining a Severity Risk Acceptance Process.
 
-## Implementation Plan
-- Steps to integrate the above guides and practices into the MVP.
-- Team roles and responsibilities.
-- Schedule for review and updates.
+### 8. Enhancing Infrastructure Security and Pipeline Safety
 
+Our collaboration with infrastructure developers, architects, and full-stack developers has been pivotal. We focused on configuring key vaults, securing secrets, and ensuring adherence to coding best practices.
 
-## Conclusion
-- **Summary of Achievements:** This document summarizes our efforts and achievements in enhancing GitHub workflow and repository security.
-- **Future Plans and Improvements:** Future plans include continuous refinement of security practices and staying aligned with emerging security trends and tools.
+### 9. Resource Monitoring with Microsoft Defender for Cloud
+
+To mitigate risks in software management, we conducted thorough health checks on each resource. This included utilizing Microsoft Defender for Cloud for diagnostics and log analysis. Quick responses to vulnerabilities and health concerns were made to maintain resource integrity. Monitored resources included:
+- Azure App Service
+- Key Vault
+- PostgreSQL Database
+- Azure Container Registry
+
+### 10. Implementing OpenSSF Guidelines
+
+We integrated five key OpenSSF guides into our Software Development Life Cycle (SDLC) for enhanced software resilience and attack resistance:
+- Monitoring vulnerabilities with dependabot and GitHub features
+- Keeping dependencies updated and avoiding obsolete software
+- Preventing the push of secrets and credentials to repositories
+- Prioritizing Safe Design
+- Applying SAFECode's Fundamental Practices for Secure Software Development
