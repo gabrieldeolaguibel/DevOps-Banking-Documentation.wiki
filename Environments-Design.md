@@ -1,6 +1,6 @@
 # Environments Design for MVP
 ## Introduction
-The environment design for the IE Bank App MVP focuses on creating a robust, scalable, and secure infrastructure. Leveraging Azure DevOps and DevSecOps best practices, our approach ensures optimal performance, security, and reliability.
+The environment design for the IE Bank App MVP focuses on creating a robust, scalable, and secure infrastructure. Leveraging Azure DevOps and DevSecOps best practices, our approach ensures optimal performance, security, and reliability. More information on security available in the security wiki.
 ## Deployment Strategy
 * High-Level Strategy: Test Driven Development to ensure that not only our code meets all our requirements but also functionality. For more information see our [deployment strategy](https://github.com/gabrieldeolaguibel/DevOps-Banking-Documentation/wiki/Application-Design#deployment-strategy).
 * Continuous Integration/Continuous Deployment (CI/CD): Utilizes GitHub Actions to automate the testing, building, and deployment processes. This pipeline supports rapid iterations and consistent quality.
