@@ -44,7 +44,17 @@ Include sequence diagram for the identified use cases
 
 
 ## Deployment strategy
-* Include environment design
+
+* Our deployment strategy followed the following format
+> * All of our deployment of cloud resources utilized the CARML library, bicep templates and github workflows.
+> * We first deployed our azure infrastructure which involved a number of things including key vaults, app service plan, continaer registries, databases, database servers, and web apps for the back and front end.
+> * Our backend was containerized using docker.
+
+> * To deploy to our actual resources, we ended up doing it based on our branches, our main deploys to our production and uat environment. Our feature branches deploy directly to dev.
+> * In order to push code to the main branch it needs to be reviewed by another developer with the use of pull requests and reviews.
+> * If you are a verified CODEOWNER, you can create a branch that starts with feature/ and then deploy to dev directly from your branch.
+
+
 * Review and take decisions based on [DevOps checklist - Azure Architecture Center | Microsoft Learn](https://learn.microsoft.com/en-us/azure/architecture/checklist/dev-ops)
 * Review and take decisions on [DevSecOps with GitHub Security - Azure Architecture Center | Microsoft Learn](https://learn.microsoft.com/en-us/azure/architecture/solution-ideas/articles/devsecops-in-github)
 
